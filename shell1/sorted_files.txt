@@ -1,0 +1,10 @@
+background_output.txt
+file_list.txt
+filtered_output.txt
+input.txt
+output1.txt
+output2.txt
+output.txt
+script_output.txt
+sorted_files.txt
+sorted_output.txt
